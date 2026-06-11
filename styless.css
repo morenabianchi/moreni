@@ -1,0 +1,180 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: white;
+}
+
+
+header{
+    border: 2px solid black;
+    margin: 20px;
+    padding: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: #d9d9d9;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: bold;
+}
+
+header h1{
+    font-size: 28px;
+}
+
+
+nav{
+    border: 2px solid black;
+    margin: 0 20px 20px 20px;
+    padding: 15px;
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+
+    list-style: none;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+
+main{
+    border: 2px solid black;
+    margin: 20px;
+    padding: 30px;
+    min-height: 500px;
+}
+
+
+.contenedor-mascotas{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.card{
+    background-color: #9be7ef;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+}
+
+.card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+
+.acerca{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.caja{
+    background-color: #e8e8e8;
+    padding: 20px;
+    min-height: 220px;
+}
+
+.caja img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+
+.formulario{
+    width: 400px;
+    margin: auto;
+}
+
+.formulario label{
+    font-weight: bold;
+}
+
+.formulario input,
+.formulario textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid gray;
+}
+
+.formulario textarea{
+    height: 120px;
+    resize: none;
+}
+
+.boton{
+    background-color: #9be7ef;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+footer{
+    border: 2px solid black;
+    margin: 20px;
+    padding: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer a{
+    text-decoration: none;
+    color: black;
+}
+
+.logo-footer{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #d9d9d9;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo img,
+.logo-footer img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:50%;
+}
